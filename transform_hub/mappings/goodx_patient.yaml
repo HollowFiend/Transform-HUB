@@ -1,0 +1,10 @@
+﻿# Optional mapping file (human-readable)
+# Purpose:
+# - If you prefer declarative field maps instead of code-only transforms,
+#   you can keep mappings here and have transforms load them.
+#
+# Example (not active yet):
+# uid: external_id
+# entity_uid: entity_uid
+# name: first_name
+# surname: last_name
